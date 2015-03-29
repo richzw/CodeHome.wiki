@@ -1,0 +1,1 @@
+![Pic](http://photo.weibo.com/3851645388/wbphotos/large/mid/3823517990716817/pid/e59371ccgw1eqfi32stuqj20c89g34qq)Welcome to the CodeHome wiki!
